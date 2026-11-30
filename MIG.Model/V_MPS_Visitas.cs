@@ -1,0 +1,31 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace MIG.Model;
+
+public partial class V_MPS_Visitas
+{
+    public int iCveVisita { get; set; }
+
+    public int iCveUnica { get; set; }
+
+    public int iAnio { get; set; }
+
+    public int iCveUsuario { get; set; }
+
+    public DateTime dFechaProgramacion { get; set; }
+
+    public DateTime? dFechaRealizada { get; set; }
+
+    public bool? bReprogramada { get; set; }
+
+    public DateTime dFechaRegistro { get; set; }
+
+    public DateTime dFechaUltimaActualizacion { get; set; }
+
+    public double? fCalificacion { get; set; }
+
+    public int iCveEstatusVisita { get; set; }
+
+    public string? cDescEstatusVisita { get; set; }
+}

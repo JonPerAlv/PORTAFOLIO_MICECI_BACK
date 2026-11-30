@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MIG.DAL\MIG.DAL.csproj" />
+    <ProjectReference Include="..\MIG.DTO\MIG.DTO.csproj" />
+    <ProjectReference Include="..\MIG.Model\MIG.Model.csproj" />
+    <ProjectReference Include="..\MIG.Utility\MIG.Utility.csproj" />
+  </ItemGroup>
+
+</Project>

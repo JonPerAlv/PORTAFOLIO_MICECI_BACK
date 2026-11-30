@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="VSP_GC_Eventos_FaltasNinosDTO.cs" />
+    <Compile Remove="_RAU_NotificacionDTO.cs" />
+  </ItemGroup>
+
+</Project>
